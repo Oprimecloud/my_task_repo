@@ -28,6 +28,8 @@ from my_data import data
 from utils import helpers
 from services import library
 
+import utils.transport
+import utils.session
 def show_books():
     books = data.get_books()
     if not books:
